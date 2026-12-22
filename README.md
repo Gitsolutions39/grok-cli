@@ -62,3 +62,4 @@ Adopt the habit of putting every recurring prompt in a small `.cmd` or PowerShel
 Grok Cli is a client for xAI's Grok models; Grok and xAI are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by xAI. Behaviour may vary by version.
 
 <!-- m:27efc11f40 -->
+
